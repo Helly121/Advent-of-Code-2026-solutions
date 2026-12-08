@@ -5,7 +5,6 @@ using namespace std;
 void part1(vector<string> &instructions) {
 
     unordered_map<string, pair<int, int>> mp;
-
     bool found = false;
 
     // Keep processing until SHOVEL is found
